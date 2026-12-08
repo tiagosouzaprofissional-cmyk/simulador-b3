@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "05/12/2026 02:58",
+  "atualizado_em": "08/12/2026 07:11",
   "destaques": [
     "BBAS3",
     "BBSE3",
@@ -61,10 +61,10 @@
     },
     "XSPI11": {
       "nome": "XP S&P 500 Dividendos ETF",
-      "preco": 106.61,
+      "preco": 106.25,
       "dy": 9.8,
-      "dpa": 10.45,
-      "teto_bazin": 174.13
+      "dpa": 10.41,
+      "teto_bazin": 173.54
     },
     "XBCI11": {
       "nome": "XP Crédito Imobiliário ETF",
@@ -131,8 +131,8 @@
     },
     "COIN11": {
       "nome": "COIN11",
-      "preco": 28.57,
-      "dy": 43.32,
+      "preco": 28.2,
+      "dy": 43.89,
       "dpa": 12.38,
       "teto_bazin": 206.27
     },
@@ -453,10 +453,10 @@
     },
     "RAIZ4": {
       "nome": "RAIZ4",
-      "preco": 17.55,
+      "preco": 17.22,
       "dy": 6.0,
-      "dpa": 1.05,
-      "teto_bazin": 17.55
+      "dpa": 1.03,
+      "teto_bazin": 17.22
     },
     "GGBR4": {
       "nome": "GGBR4",
@@ -545,9 +545,9 @@
     "WEGE3": {
       "nome": "WEGE3",
       "preco": 49.59,
-      "dy": 4.04,
-      "dpa": 2.0,
-      "teto_bazin": 33.39
+      "dy": 3.13,
+      "dpa": 1.55,
+      "teto_bazin": 25.84
     },
     "TUPY3": {
       "nome": "TUPY3",
@@ -650,9 +650,9 @@
     "CAML3": {
       "nome": "CAML3",
       "preco": 5.16,
-      "dy": 9.38,
-      "dpa": 0.48,
-      "teto_bazin": 8.06
+      "dy": 7.95,
+      "dpa": 0.41,
+      "teto_bazin": 6.84
     },
     "ABEV3": {
       "nome": "ABEV3",
@@ -1013,43 +1013,43 @@
     },
     "SNAG11": {
       "nome": "SNAG11",
-      "preco": 9.57,
-      "dy": 16.41,
+      "preco": 9.47,
+      "dy": 16.58,
       "dpa": 1.57,
       "teto_bazin": 26.17
     },
     "KNCA11": {
       "nome": "KNCA11",
-      "preco": 84.0,
-      "dy": 13.58,
+      "preco": 84.65,
+      "dy": 13.48,
       "dpa": 11.41,
       "teto_bazin": 190.17
     },
     "RZAG11": {
       "nome": "RZAG11",
-      "preco": 7.69,
-      "dy": 17.88,
+      "preco": 7.56,
+      "dy": 18.19,
       "dpa": 1.38,
       "teto_bazin": 22.92
     },
     "VGIA11": {
       "nome": "VGIA11",
-      "preco": 8.31,
-      "dy": 19.13,
+      "preco": 8.34,
+      "dy": 19.06,
       "dpa": 1.59,
       "teto_bazin": 26.5
     },
     "FGAA11": {
       "nome": "FGAA11",
-      "preco": 8.02,
-      "dy": 17.02,
+      "preco": 8.05,
+      "dy": 16.96,
       "dpa": 1.36,
       "teto_bazin": 22.75
     },
     "XPCA11": {
       "nome": "XPCA11",
-      "preco": 6.64,
-      "dy": 18.67,
+      "preco": 6.59,
+      "dy": 18.82,
       "dpa": 1.24,
       "teto_bazin": 20.67
     },
