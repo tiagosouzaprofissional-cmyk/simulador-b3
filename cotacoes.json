@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "22/12/2026 02:48",
+  "atualizado_em": "23/12/2026 01:32",
   "destaques": [
     "BBAS3",
     "BBSE3",
@@ -19,99 +19,99 @@
   "ativos": {
     "BBAS3": {
       "nome": "Banco do Brasil",
-      "preco": 14.93,
-      "dy": 3.6,
+      "preco": 14.5,
+      "dy": 3.7,
       "dpa": 0.54,
       "teto_bazin": 8.95
     },
     "BBSE3": {
       "nome": "BB Seguridade",
-      "preco": 36.0,
-      "dy": 12.75,
+      "preco": 35.82,
+      "dy": 12.81,
       "dpa": 4.59,
       "teto_bazin": 76.5
     },
     "ITSA4": {
       "nome": "Itaúsa",
-      "preco": 12.89,
-      "dy": 2.72,
+      "preco": 12.7,
+      "dy": 2.76,
       "dpa": 0.35,
       "teto_bazin": 5.85
     },
     "BBDC3": {
       "nome": "Bradesco ON",
-      "preco": 13.06,
-      "dy": 11.22,
+      "preco": 12.94,
+      "dy": 11.33,
       "dpa": 1.47,
       "teto_bazin": 24.43
     },
     "BBDC4": {
       "nome": "Bradesco PN",
-      "preco": 14.2,
-      "dy": 11.36,
+      "preco": 14.06,
+      "dy": 11.47,
       "dpa": 1.61,
       "teto_bazin": 26.87
     },
     "TRXF11": {
       "nome": "TRX Real Estate (FII)",
-      "preco": 47.6,
-      "dy": 24.79,
+      "preco": 46.99,
+      "dy": 25.11,
       "dpa": 11.8,
       "teto_bazin": 196.67
     },
     "XSPI11": {
       "nome": "XP S&P 500 Dividendos ETF",
-      "preco": 106.8,
+      "preco": 106.05,
       "dy": 9.8,
-      "dpa": 10.47,
-      "teto_bazin": 174.44
+      "dpa": 10.39,
+      "teto_bazin": 173.22
     },
     "XBCI11": {
       "nome": "XP Crédito Imobiliário ETF",
-      "preco": 41.07,
+      "preco": 42.22,
       "dy": 11.4,
-      "dpa": 4.68,
-      "teto_bazin": 78.03
+      "dpa": 4.81,
+      "teto_bazin": 80.22
     },
     "TAEE11": {
       "nome": "Taesa",
-      "preco": 39.02,
-      "dy": 8.01,
+      "preco": 38.87,
+      "dy": 8.04,
       "dpa": 3.12,
       "teto_bazin": 52.07
     },
     "ISAE4": {
       "nome": "ISA Energia (CTEEP)",
-      "preco": 26.27,
-      "dy": 7.78,
+      "preco": 25.94,
+      "dy": 7.88,
       "dpa": 2.05,
       "teto_bazin": 34.08
     },
     "CMIG4": {
       "nome": "Cemig PN",
-      "preco": 11.32,
-      "dy": 10.06,
+      "preco": 11.04,
+      "dy": 10.32,
       "dpa": 1.14,
       "teto_bazin": 18.99
     },
     "CPFE3": {
       "nome": "CPFL Energia",
-      "preco": 42.33,
-      "dy": 8.82,
+      "preco": 41.76,
+      "dy": 8.94,
       "dpa": 3.73,
       "teto_bazin": 62.19
     },
     "BEES3": {
       "nome": "Banestes",
-      "preco": 9.39,
-      "dy": 6.85,
+      "preco": 9.23,
+      "dy": 6.97,
       "dpa": 0.64,
       "teto_bazin": 10.72
     },
     "CXSE3": {
       "nome": "Caixa Seguridade",
-      "preco": 18.8,
-      "dy": 7.35,
+      "preco": 18.62,
+      "dy": 7.42,
       "dpa": 1.38,
       "teto_bazin": 23.04
     },
@@ -124,24 +124,24 @@
     },
     "CHIP11": {
       "nome": "CHIP11",
-      "preco": 32.4,
+      "preco": 30.97,
       "dy": 9.5,
-      "dpa": 3.08,
-      "teto_bazin": 51.3
+      "dpa": 2.94,
+      "teto_bazin": 49.04
     },
     "COIN11": {
       "nome": "COIN11",
-      "preco": 25.49,
-      "dy": 50.85,
+      "preco": 26.78,
+      "dy": 48.4,
       "dpa": 12.96,
       "teto_bazin": 216.01
     },
     "ETHY11": {
       "nome": "ETHY11",
-      "preco": 36.68,
+      "preco": 37.9,
       "dy": 11.5,
-      "dpa": 4.22,
-      "teto_bazin": 70.3
+      "dpa": 4.36,
+      "teto_bazin": 72.64
     },
     "OBTC3": {
       "nome": "OBTC3",
@@ -152,183 +152,183 @@
     },
     "NDIV11": {
       "nome": "NDIV11",
-      "preco": 111.47,
+      "preco": 109.98,
       "dy": 8.5,
-      "dpa": 9.47,
-      "teto_bazin": 157.92
+      "dpa": 9.35,
+      "teto_bazin": 155.81
     },
     "DIVO11": {
       "nome": "DIVO11",
-      "preco": 120.27,
+      "preco": 119.13,
       "dy": 7.5,
-      "dpa": 9.02,
-      "teto_bazin": 150.34
+      "dpa": 8.93,
+      "teto_bazin": 148.91
     },
     "BOVA11": {
       "nome": "BOVA11",
-      "preco": 165.0,
+      "preco": 163.16,
       "dy": 6.0,
-      "dpa": 9.9,
-      "teto_bazin": 165.0
+      "dpa": 9.79,
+      "teto_bazin": 163.16
     },
     "IVVB11": {
       "nome": "IVVB11",
-      "preco": 468.55,
+      "preco": 467.93,
       "dy": 6.0,
-      "dpa": 28.11,
-      "teto_bazin": 468.55
+      "dpa": 28.08,
+      "teto_bazin": 467.93
     },
     "HASH11": {
       "nome": "HASH11",
-      "preco": 33.64,
+      "preco": 35.2,
       "dy": 6.0,
-      "dpa": 2.02,
-      "teto_bazin": 33.64
+      "dpa": 2.11,
+      "teto_bazin": 35.2
     },
     "ITUB3": {
       "nome": "ITUB3",
-      "preco": 43.7,
+      "preco": 43.67,
       "dy": 2.13,
       "dpa": 0.93,
       "teto_bazin": 15.48
     },
     "ITUB4": {
       "nome": "ITUB4",
-      "preco": 39.17,
-      "dy": 2.37,
+      "preco": 38.86,
+      "dy": 2.39,
       "dpa": 0.93,
       "teto_bazin": 15.48
     },
     "SANB11": {
       "nome": "SANB11",
-      "preco": 26.4,
-      "dy": 8.23,
+      "preco": 26.98,
+      "dy": 8.05,
       "dpa": 2.17,
       "teto_bazin": 36.21
     },
     "SANB3": {
       "nome": "SANB3",
-      "preco": 13.3,
-      "dy": 7.78,
+      "preco": 13.27,
+      "dy": 7.8,
       "dpa": 1.03,
       "teto_bazin": 17.24
     },
     "SANB4": {
       "nome": "SANB4",
-      "preco": 13.1,
-      "dy": 8.69,
+      "preco": 13.29,
+      "dy": 8.56,
       "dpa": 1.14,
       "teto_bazin": 18.97
     },
     "BPAC11": {
       "nome": "BPAC11",
-      "preco": 55.2,
-      "dy": 1.68,
+      "preco": 54.25,
+      "dy": 1.71,
       "dpa": 0.93,
       "teto_bazin": 15.42
     },
     "BRSR6": {
       "nome": "BRSR6",
-      "preco": 11.5,
-      "dy": 11.67,
+      "preco": 11.43,
+      "dy": 11.74,
       "dpa": 1.34,
       "teto_bazin": 22.37
     },
     "ABCB4": {
       "nome": "ABCB4",
-      "preco": 23.07,
-      "dy": 11.65,
+      "preco": 23.06,
+      "dy": 11.66,
       "dpa": 2.69,
       "teto_bazin": 44.81
     },
     "BMGB4": {
       "nome": "BMGB4",
-      "preco": 4.88,
-      "dy": 9.13,
+      "preco": 4.89,
+      "dy": 9.11,
       "dpa": 0.45,
       "teto_bazin": 7.42
     },
     "BRBI11": {
       "nome": "BRBI11",
-      "preco": 9.04,
-      "dy": 5.31,
+      "preco": 9.17,
+      "dy": 5.23,
       "dpa": 0.48,
       "teto_bazin": 8.0
     },
     "PSSA3": {
       "nome": "PSSA3",
-      "preco": 40.22,
-      "dy": 8.78,
+      "preco": 40.07,
+      "dy": 8.81,
       "dpa": 3.53,
       "teto_bazin": 58.84
     },
     "IRBR3": {
       "nome": "IRBR3",
-      "preco": 60.74,
-      "dy": 2.6,
+      "preco": 59.28,
+      "dy": 2.66,
       "dpa": 1.58,
       "teto_bazin": 26.33
     },
     "B3SA3": {
       "nome": "B3SA3",
-      "preco": 15.4,
-      "dy": 5.86,
+      "preco": 15.31,
+      "dy": 5.9,
       "dpa": 0.9,
       "teto_bazin": 15.04
     },
     "BEES4": {
       "nome": "BEES4",
-      "preco": 9.43,
-      "dy": 6.82,
+      "preco": 9.6,
+      "dy": 6.7,
       "dpa": 0.64,
       "teto_bazin": 10.72
     },
     "EGIE3": {
       "nome": "EGIE3",
-      "preco": 26.22,
-      "dy": 4.2,
+      "preco": 25.99,
+      "dy": 4.24,
       "dpa": 1.1,
       "teto_bazin": 18.35
     },
     "EQTL3": {
       "nome": "EQTL3",
-      "preco": 35.57,
-      "dy": 1.02,
+      "preco": 34.92,
+      "dy": 1.04,
       "dpa": 0.36,
       "teto_bazin": 6.05
     },
     "CPLE3": {
       "nome": "CPLE3",
-      "preco": 15.19,
-      "dy": 8.93,
+      "preco": 15.06,
+      "dy": 9.0,
       "dpa": 1.36,
       "teto_bazin": 22.6
     },
     "ENGI11": {
       "nome": "ENGI11",
-      "preco": 50.63,
-      "dy": 0.99,
+      "preco": 49.68,
+      "dy": 1.01,
       "dpa": 0.5,
       "teto_bazin": 8.33
     },
     "AURE3": {
       "nome": "AURE3",
-      "preco": 12.07,
+      "preco": 12.02,
       "dy": 6.0,
       "dpa": 0.72,
-      "teto_bazin": 12.07
+      "teto_bazin": 12.02
     },
     "ALUP11": {
       "nome": "ALUP11",
-      "preco": 33.61,
-      "dy": 2.95,
+      "preco": 33.21,
+      "dy": 2.98,
       "dpa": 0.99,
       "teto_bazin": 16.5
     },
     "CMIG3": {
       "nome": "CMIG3",
-      "preco": 17.19,
-      "dy": 7.3,
+      "preco": 17.01,
+      "dy": 7.37,
       "dpa": 1.25,
       "teto_bazin": 20.91
     },
@@ -341,255 +341,255 @@
     },
     "TAEE4": {
       "nome": "TAEE4",
-      "preco": 13.02,
-      "dy": 8.0,
+      "preco": 12.93,
+      "dy": 8.05,
       "dpa": 1.04,
       "teto_bazin": 17.36
     },
     "ISAE3": {
       "nome": "ISAE3",
-      "preco": 37.84,
+      "preco": 37.85,
       "dy": 5.4,
       "dpa": 2.05,
       "teto_bazin": 34.08
     },
     "SBSP3": {
       "nome": "SBSP3",
-      "preco": 27.92,
-      "dy": 5.17,
+      "preco": 27.4,
+      "dy": 5.27,
       "dpa": 1.44,
       "teto_bazin": 24.07
     },
     "SAPR11": {
       "nome": "SAPR11",
-      "preco": 34.65,
-      "dy": 1.59,
+      "preco": 34.56,
+      "dy": 1.6,
       "dpa": 0.55,
       "teto_bazin": 9.21
     },
     "SAPR4": {
       "nome": "SAPR4",
-      "preco": 6.64,
-      "dy": 1.69,
+      "preco": 6.69,
+      "dy": 1.68,
       "dpa": 0.11,
       "teto_bazin": 1.88
     },
     "SAPR3": {
       "nome": "SAPR3",
-      "preco": 7.86,
-      "dy": 1.3,
+      "preco": 7.82,
+      "dy": 1.31,
       "dpa": 0.1,
       "teto_bazin": 1.7
     },
     "CSMG3": {
       "nome": "CSMG3",
-      "preco": 60.86,
-      "dy": 2.41,
+      "preco": 60.45,
+      "dy": 2.42,
       "dpa": 1.47,
       "teto_bazin": 24.43
     },
     "PETR4": {
       "nome": "PETR4",
-      "preco": 41.57,
-      "dy": 11.73,
-      "dpa": 4.87,
-      "teto_bazin": 81.25
+      "preco": 40.8,
+      "dy": 14.86,
+      "dpa": 6.06,
+      "teto_bazin": 101.03
     },
     "PETR3": {
       "nome": "PETR3",
-      "preco": 46.8,
-      "dy": 10.42,
-      "dpa": 4.87,
-      "teto_bazin": 81.25
+      "preco": 46.25,
+      "dy": 13.11,
+      "dpa": 6.06,
+      "teto_bazin": 101.03
     },
     "VALE3": {
       "nome": "VALE3",
-      "preco": 55.75,
-      "dy": 3.64,
+      "preco": 54.94,
+      "dy": 3.7,
       "dpa": 2.03,
       "teto_bazin": 33.85
     },
     "PRIO3": {
       "nome": "PRIO3",
-      "preco": 55.85,
+      "preco": 56.75,
       "dy": 6.0,
-      "dpa": 3.35,
-      "teto_bazin": 55.85
+      "dpa": 3.4,
+      "teto_bazin": 56.75
     },
     "RECV3": {
       "nome": "RECV3",
-      "preco": 10.1,
-      "dy": 16.89,
+      "preco": 10.03,
+      "dy": 17.0,
       "dpa": 1.71,
       "teto_bazin": 28.42
     },
     "BRAV3": {
       "nome": "BRAV3",
-      "preco": 10.98,
+      "preco": 10.94,
       "dy": 1.13,
       "dpa": 0.12,
       "teto_bazin": 2.06
     },
     "CSAN3": {
       "nome": "CSAN3",
-      "preco": 3.29,
+      "preco": 3.14,
       "dy": 6.0,
-      "dpa": 0.2,
-      "teto_bazin": 3.29
+      "dpa": 0.19,
+      "teto_bazin": 3.14
     },
     "UGPA3": {
       "nome": "UGPA3",
-      "preco": 32.1,
-      "dy": 6.23,
+      "preco": 32.28,
+      "dy": 6.2,
       "dpa": 2.0,
       "teto_bazin": 33.33
     },
     "VBBR3": {
       "nome": "VBBR3",
-      "preco": 32.43,
-      "dy": 3.74,
+      "preco": 32.1,
+      "dy": 3.78,
       "dpa": 1.21,
       "teto_bazin": 20.23
     },
     "RAIZ4": {
       "nome": "RAIZ4",
-      "preco": 13.8,
+      "preco": 12.3,
       "dy": 6.0,
-      "dpa": 0.83,
-      "teto_bazin": 13.8
+      "dpa": 0.74,
+      "teto_bazin": 12.3
     },
     "GGBR4": {
       "nome": "GGBR4",
-      "preco": 24.49,
-      "dy": 3.47,
+      "preco": 24.55,
+      "dy": 3.46,
       "dpa": 0.85,
       "teto_bazin": 14.17
     },
     "GGBR3": {
       "nome": "GGBR3",
-      "preco": 20.72,
-      "dy": 4.1,
+      "preco": 20.78,
+      "dy": 4.09,
       "dpa": 0.85,
       "teto_bazin": 14.17
     },
     "GOAU4": {
       "nome": "GOAU4",
-      "preco": 11.02,
+      "preco": 11.01,
       "dy": 3.63,
       "dpa": 0.4,
       "teto_bazin": 6.67
     },
     "CSNA3": {
       "nome": "CSNA3",
-      "preco": 3.06,
+      "preco": 2.96,
       "dy": 6.0,
       "dpa": 0.18,
-      "teto_bazin": 3.06
+      "teto_bazin": 2.96
     },
     "USIM5": {
       "nome": "USIM5",
-      "preco": 4.52,
+      "preco": 4.56,
       "dy": 6.0,
       "dpa": 0.27,
-      "teto_bazin": 4.52
+      "teto_bazin": 4.56
     },
     "CMIN3": {
       "nome": "CMIN3",
-      "preco": 4.99,
-      "dy": 4.4,
+      "preco": 4.81,
+      "dy": 4.56,
       "dpa": 0.22,
       "teto_bazin": 3.66
     },
     "FESA4": {
       "nome": "FESA4",
-      "preco": 4.6,
+      "preco": 4.65,
       "dy": 6.0,
       "dpa": 0.28,
-      "teto_bazin": 4.6
+      "teto_bazin": 4.65
     },
     "SUZB3": {
       "nome": "SUZB3",
-      "preco": 47.87,
-      "dy": 1.88,
+      "preco": 47.67,
+      "dy": 1.89,
       "dpa": 0.9,
       "teto_bazin": 14.98
     },
     "KLBN11": {
       "nome": "KLBN11",
-      "preco": 13.81,
+      "preco": 13.54,
       "dy": 6.0,
-      "dpa": 0.83,
-      "teto_bazin": 13.81
+      "dpa": 0.81,
+      "teto_bazin": 13.54
     },
     "KLBN4": {
       "nome": "KLBN4",
-      "preco": 2.78,
+      "preco": 2.71,
       "dy": 6.0,
-      "dpa": 0.17,
-      "teto_bazin": 2.78
+      "dpa": 0.16,
+      "teto_bazin": 2.71
     },
     "KLBN3": {
       "nome": "KLBN3",
-      "preco": 2.79,
+      "preco": 2.76,
       "dy": 6.0,
       "dpa": 0.17,
-      "teto_bazin": 2.79
+      "teto_bazin": 2.76
     },
     "RANI3": {
       "nome": "RANI3",
-      "preco": 7.22,
-      "dy": 5.8,
+      "preco": 7.11,
+      "dy": 5.89,
       "dpa": 0.42,
       "teto_bazin": 6.98
     },
     "WEGE3": {
       "nome": "WEGE3",
-      "preco": 47.64,
-      "dy": 3.44,
+      "preco": 46.93,
+      "dy": 3.49,
       "dpa": 1.64,
       "teto_bazin": 27.3
     },
     "TUPY3": {
       "nome": "TUPY3",
-      "preco": 20.82,
+      "preco": 20.57,
       "dy": 6.0,
-      "dpa": 1.25,
-      "teto_bazin": 20.82
+      "dpa": 1.23,
+      "teto_bazin": 20.57
     },
     "ROMI3": {
       "nome": "ROMI3",
-      "preco": 5.48,
-      "dy": 9.49,
+      "preco": 5.44,
+      "dy": 9.56,
       "dpa": 0.52,
       "teto_bazin": 8.67
     },
     "LEVE3": {
       "nome": "LEVE3",
-      "preco": 31.17,
-      "dy": 9.77,
+      "preco": 31.79,
+      "dy": 9.58,
       "dpa": 3.05,
       "teto_bazin": 50.77
     },
     "POMO4": {
       "nome": "POMO4",
-      "preco": 3.09,
-      "dy": 6.96,
+      "preco": 3.08,
+      "dy": 6.98,
       "dpa": 0.22,
       "teto_bazin": 3.58
     },
     "RAPT4": {
       "nome": "RAPT4",
-      "preco": 3.71,
+      "preco": 3.7,
       "dy": 6.0,
       "dpa": 0.22,
-      "teto_bazin": 3.71
+      "teto_bazin": 3.7
     },
     "KEPL3": {
       "nome": "KEPL3",
-      "preco": 7.14,
+      "preco": 7.3,
       "dy": 6.0,
-      "dpa": 0.43,
-      "teto_bazin": 7.14
+      "dpa": 0.44,
+      "teto_bazin": 7.3
     },
     "SHUL4": {
       "nome": "SHUL4",
@@ -600,17 +600,17 @@
     },
     "AGRO3": {
       "nome": "AGRO3",
-      "preco": 16.17,
-      "dy": 1.86,
+      "preco": 16.0,
+      "dy": 1.88,
       "dpa": 0.3,
       "teto_bazin": 5.02
     },
     "SLCE3": {
       "nome": "SLCE3",
-      "preco": 17.21,
+      "preco": 16.93,
       "dy": 6.0,
-      "dpa": 1.03,
-      "teto_bazin": 17.21
+      "dpa": 1.02,
+      "teto_bazin": 16.93
     },
     "TTEN3": {
       "nome": "TTEN3",
@@ -621,337 +621,337 @@
     },
     "SMTO3": {
       "nome": "SMTO3",
-      "preco": 16.67,
-      "dy": 1.3,
+      "preco": 16.43,
+      "dy": 1.32,
       "dpa": 0.22,
       "teto_bazin": 3.61
     },
     "JALL3": {
       "nome": "JALL3",
-      "preco": 2.03,
-      "dy": 0.39,
+      "preco": 2.01,
+      "dy": 0.4,
       "dpa": 0.01,
       "teto_bazin": 0.13
     },
     "BEEF3": {
       "nome": "BEEF3",
-      "preco": 3.86,
-      "dy": 0.81,
+      "preco": 3.75,
+      "dy": 0.83,
       "dpa": 0.03,
       "teto_bazin": 0.52
     },
     "MDIA3": {
       "nome": "MDIA3",
-      "preco": 15.27,
-      "dy": 6.26,
+      "preco": 14.97,
+      "dy": 6.39,
       "dpa": 0.96,
       "teto_bazin": 15.94
     },
     "CAML3": {
       "nome": "CAML3",
-      "preco": 5.31,
-      "dy": 7.73,
+      "preco": 5.25,
+      "dy": 7.82,
       "dpa": 0.41,
       "teto_bazin": 6.84
     },
     "ABEV3": {
       "nome": "ABEV3",
-      "preco": 15.04,
-      "dy": 3.53,
+      "preco": 14.89,
+      "dy": 3.57,
       "dpa": 0.53,
       "teto_bazin": 8.86
     },
     "VIVT3": {
       "nome": "VIVT3",
-      "preco": 35.88,
+      "preco": 35.89,
       "dy": 6.86,
       "dpa": 2.46,
       "teto_bazin": 41.05
     },
     "TIMS3": {
       "nome": "TIMS3",
-      "preco": 21.76,
-      "dy": 6.77,
-      "dpa": 1.47,
-      "teto_bazin": 24.54
+      "preco": 21.68,
+      "dy": 7.64,
+      "dpa": 1.66,
+      "teto_bazin": 27.59
     },
     "UNIP6": {
       "nome": "UNIP6",
-      "preco": 42.59,
+      "preco": 42.43,
       "dy": 6.0,
-      "dpa": 2.56,
-      "teto_bazin": 42.59
+      "dpa": 2.55,
+      "teto_bazin": 42.43
     },
     "UNIP3": {
       "nome": "UNIP3",
-      "preco": 42.1,
+      "preco": 41.66,
       "dy": 6.0,
-      "dpa": 2.53,
-      "teto_bazin": 42.1
+      "dpa": 2.5,
+      "teto_bazin": 41.66
     },
     "RADL3": {
       "nome": "RADL3",
-      "preco": 16.07,
-      "dy": 2.41,
+      "preco": 16.25,
+      "dy": 2.39,
       "dpa": 0.39,
       "teto_bazin": 6.46
     },
     "FLRY3": {
       "nome": "FLRY3",
-      "preco": 22.3,
-      "dy": 3.23,
+      "preco": 21.98,
+      "dy": 3.28,
       "dpa": 0.72,
       "teto_bazin": 12.02
     },
     "HYPE3": {
       "nome": "HYPE3",
-      "preco": 22.76,
-      "dy": 4.74,
+      "preco": 22.54,
+      "dy": 4.79,
       "dpa": 1.08,
       "teto_bazin": 17.98
     },
     "LREN3": {
       "nome": "LREN3",
-      "preco": 9.03,
-      "dy": 7.67,
+      "preco": 8.8,
+      "dy": 7.87,
       "dpa": 0.69,
       "teto_bazin": 11.54
     },
     "MGLU3": {
       "nome": "MGLU3",
-      "preco": 8.83,
-      "dy": 0.92,
+      "preco": 8.68,
+      "dy": 0.94,
       "dpa": 0.08,
       "teto_bazin": 1.36
     },
     "ASAI3": {
       "nome": "ASAI3",
-      "preco": 10.36,
-      "dy": 4.41,
+      "preco": 9.97,
+      "dy": 4.59,
       "dpa": 0.46,
       "teto_bazin": 7.62
     },
     "MULT3": {
       "nome": "MULT3",
-      "preco": 27.97,
-      "dy": 4.15,
+      "preco": 27.75,
+      "dy": 4.18,
       "dpa": 1.16,
       "teto_bazin": 19.35
     },
     "IGTI11": {
       "nome": "IGTI11",
-      "preco": 22.79,
-      "dy": 2.96,
+      "preco": 22.53,
+      "dy": 3.0,
       "dpa": 0.68,
       "teto_bazin": 11.25
     },
     "ALOS3": {
       "nome": "ALOS3",
-      "preco": 27.21,
-      "dy": 13.96,
+      "preco": 26.98,
+      "dy": 14.07,
       "dpa": 3.8,
       "teto_bazin": 63.29
     },
     "CYRE3": {
       "nome": "CYRE3",
-      "preco": 20.24,
+      "preco": 20.01,
       "dy": 6.0,
-      "dpa": 1.21,
-      "teto_bazin": 20.24
+      "dpa": 1.2,
+      "teto_bazin": 20.01
     },
     "EZTC3": {
       "nome": "EZTC3",
-      "preco": 9.55,
-      "dy": 2.83,
+      "preco": 9.41,
+      "dy": 2.87,
       "dpa": 0.27,
       "teto_bazin": 4.5
     },
     "MRVE3": {
       "nome": "MRVE3",
-      "preco": 4.91,
+      "preco": 4.66,
       "dy": 6.0,
-      "dpa": 0.29,
-      "teto_bazin": 4.91
+      "dpa": 0.28,
+      "teto_bazin": 4.66
     },
     "DIRR3": {
       "nome": "DIRR3",
-      "preco": 9.4,
+      "preco": 9.21,
       "dy": 6.0,
-      "dpa": 0.56,
-      "teto_bazin": 9.4
+      "dpa": 0.55,
+      "teto_bazin": 9.21
     },
     "CURY3": {
       "nome": "CURY3",
-      "preco": 26.95,
-      "dy": 8.31,
+      "preco": 26.45,
+      "dy": 8.47,
       "dpa": 2.24,
       "teto_bazin": 37.33
     },
     "LAVV3": {
       "nome": "LAVV3",
-      "preco": 8.45,
-      "dy": 12.11,
+      "preco": 8.34,
+      "dy": 12.27,
       "dpa": 1.02,
       "teto_bazin": 17.06
     },
     "JHSF3": {
       "nome": "JHSF3",
-      "preco": 9.65,
-      "dy": 8.58,
+      "preco": 9.76,
+      "dy": 8.48,
       "dpa": 0.83,
       "teto_bazin": 13.79
     },
     "RAIL3": {
       "nome": "RAIL3",
-      "preco": 15.79,
+      "preco": 15.68,
       "dy": 0.69,
       "dpa": 0.11,
       "teto_bazin": 1.81
     },
     "ECOR3": {
       "nome": "ECOR3",
-      "preco": 6.9,
-      "dy": 4.38,
+      "preco": 6.8,
+      "dy": 4.45,
       "dpa": 0.3,
       "teto_bazin": 5.04
     },
     "VAMO3": {
       "nome": "VAMO3",
-      "preco": 2.74,
+      "preco": 2.87,
       "dy": 6.0,
-      "dpa": 0.16,
-      "teto_bazin": 2.74
+      "dpa": 0.17,
+      "teto_bazin": 2.87
     },
     "RENT3": {
       "nome": "RENT3",
-      "preco": 29.07,
-      "dy": 5.55,
+      "preco": 29.02,
+      "dy": 5.56,
       "dpa": 1.61,
       "teto_bazin": 26.9
     },
     "MOVI3": {
       "nome": "MOVI3",
-      "preco": 6.16,
-      "dy": 11.91,
+      "preco": 6.3,
+      "dy": 11.65,
       "dpa": 0.73,
       "teto_bazin": 12.23
     },
     "MXRF11": {
       "nome": "MXRF11",
-      "preco": 8.59,
-      "dy": 13.79,
+      "preco": 8.62,
+      "dy": 13.74,
       "dpa": 1.18,
       "teto_bazin": 19.74
     },
     "HGLG11": {
       "nome": "HGLG11",
-      "preco": 147.0,
+      "preco": 146.91,
       "dy": 9.22,
       "dpa": 13.55,
       "teto_bazin": 225.83
     },
     "XPML11": {
       "nome": "XPML11",
-      "preco": 87.82,
-      "dy": 12.33,
+      "preco": 87.67,
+      "dy": 12.35,
       "dpa": 10.83,
       "teto_bazin": 180.5
     },
     "KNRI11": {
       "nome": "KNRI11",
-      "preco": 154.4,
-      "dy": 8.69,
+      "preco": 155.2,
+      "dy": 8.64,
       "dpa": 13.41,
       "teto_bazin": 223.5
     },
     "KNCR11": {
       "nome": "KNCR11",
-      "preco": 102.3,
-      "dy": 13.27,
+      "preco": 103.0,
+      "dy": 13.18,
       "dpa": 13.57,
       "teto_bazin": 226.23
     },
     "KNIP11": {
       "nome": "KNIP11",
-      "preco": 88.8,
-      "dy": 11.8,
+      "preco": 88.1,
+      "dy": 11.9,
       "dpa": 10.48,
       "teto_bazin": 174.67
     },
     "HGRU11": {
       "nome": "HGRU11",
-      "preco": 115.42,
-      "dy": 10.31,
+      "preco": 115.78,
+      "dy": 10.27,
       "dpa": 11.9,
       "teto_bazin": 198.26
     },
     "VISC11": {
       "nome": "VISC11",
-      "preco": 101.48,
-      "dy": 9.9,
+      "preco": 102.49,
+      "dy": 9.81,
       "dpa": 10.05,
       "teto_bazin": 167.5
     },
     "XPLG11": {
       "nome": "XPLG11",
-      "preco": 82.8,
-      "dy": 11.88,
+      "preco": 83.4,
+      "dy": 11.8,
       "dpa": 9.84,
       "teto_bazin": 164.0
     },
     "BRCO11": {
       "nome": "BRCO11",
-      "preco": 105.95,
-      "dy": 10.46,
+      "preco": 105.5,
+      "dy": 10.5,
       "dpa": 11.08,
       "teto_bazin": 184.67
     },
     "BTLG11": {
       "nome": "BTLG11",
-      "preco": 96.6,
-      "dy": 10.01,
+      "preco": 96.5,
+      "dy": 10.02,
       "dpa": 9.67,
       "teto_bazin": 161.21
     },
     "VILG11": {
       "nome": "VILG11",
-      "preco": 90.89,
-      "dy": 10.71,
+      "preco": 91.5,
+      "dy": 10.63,
       "dpa": 9.73,
       "teto_bazin": 162.17
     },
     "HGBS11": {
       "nome": "HGBS11",
-      "preco": 17.43,
-      "dy": 11.53,
+      "preco": 17.62,
+      "dy": 11.41,
       "dpa": 2.01,
       "teto_bazin": 33.5
     },
     "CPTS11": {
       "nome": "CPTS11",
-      "preco": 6.51,
-      "dy": 16.59,
+      "preco": 6.6,
+      "dy": 16.36,
       "dpa": 1.08,
       "teto_bazin": 18.0
     },
     "RECR11": {
       "nome": "RECR11",
-      "preco": 52.75,
-      "dy": 20.48,
+      "preco": 52.1,
+      "dy": 20.74,
       "dpa": 10.8,
       "teto_bazin": 180.06
     },
     "VRTA11": {
       "nome": "VRTA11",
-      "preco": 62.59,
-      "dy": 16.3,
+      "preco": 63.29,
+      "dy": 16.12,
       "dpa": 10.2,
       "teto_bazin": 170.0
     },
     "HGCR11": {
       "nome": "HGCR11",
-      "preco": 86.56,
-      "dy": 13.52,
+      "preco": 86.0,
+      "dy": 13.6,
       "dpa": 11.7,
       "teto_bazin": 195.0
     },
@@ -964,85 +964,85 @@
     },
     "KNSC11": {
       "nome": "KNSC11",
-      "preco": 8.18,
-      "dy": 13.55,
+      "preco": 8.26,
+      "dy": 13.42,
       "dpa": 1.11,
       "teto_bazin": 18.48
     },
     "TGAR11": {
       "nome": "TGAR11",
-      "preco": 28.96,
-      "dy": 28.9,
+      "preco": 28.95,
+      "dy": 28.91,
       "dpa": 8.37,
       "teto_bazin": 139.5
     },
     "RZTR11": {
       "nome": "RZTR11",
-      "preco": 65.57,
-      "dy": 17.08,
+      "preco": 66.5,
+      "dy": 16.84,
       "dpa": 11.2,
       "teto_bazin": 186.67
     },
     "ALZR11": {
       "nome": "ALZR11",
-      "preco": 9.55,
-      "dy": 10.56,
+      "preco": 9.56,
+      "dy": 10.55,
       "dpa": 1.01,
       "teto_bazin": 16.81
     },
     "GGRC11": {
       "nome": "GGRC11",
-      "preco": 8.17,
-      "dy": 14.69,
+      "preco": 8.25,
+      "dy": 14.55,
       "dpa": 1.2,
       "teto_bazin": 20.0
     },
     "VGHF11": {
       "nome": "VGHF11",
-      "preco": 3.84,
-      "dy": 20.18,
+      "preco": 3.82,
+      "dy": 20.29,
       "dpa": 0.78,
       "teto_bazin": 12.92
     },
     "VGIR11": {
       "nome": "VGIR11",
-      "preco": 7.77,
-      "dy": 18.91,
+      "preco": 7.76,
+      "dy": 18.93,
       "dpa": 1.47,
       "teto_bazin": 24.48
     },
     "SNAG11": {
       "nome": "SNAG11",
-      "preco": 9.23,
-      "dy": 16.9,
+      "preco": 9.22,
+      "dy": 16.92,
       "dpa": 1.56,
       "teto_bazin": 26.0
     },
     "KNCA11": {
       "nome": "KNCA11",
-      "preco": 85.5,
-      "dy": 13.35,
+      "preco": 84.49,
+      "dy": 13.5,
       "dpa": 11.41,
       "teto_bazin": 190.17
     },
     "RZAG11": {
       "nome": "RZAG11",
-      "preco": 7.35,
-      "dy": 18.71,
+      "preco": 7.39,
+      "dy": 18.61,
       "dpa": 1.38,
       "teto_bazin": 22.92
     },
     "VGIA11": {
       "nome": "VGIA11",
-      "preco": 7.77,
-      "dy": 20.33,
+      "preco": 7.93,
+      "dy": 19.92,
       "dpa": 1.58,
       "teto_bazin": 26.33
     },
     "FGAA11": {
       "nome": "FGAA11",
-      "preco": 7.83,
-      "dy": 17.31,
+      "preco": 7.86,
+      "dy": 17.24,
       "dpa": 1.35,
       "teto_bazin": 22.58
     },
@@ -1055,8 +1055,8 @@
     },
     "KFOF11": {
       "nome": "KFOF11",
-      "preco": 73.01,
-      "dy": 13.15,
+      "preco": 74.18,
+      "dy": 12.94,
       "dpa": 9.6,
       "teto_bazin": 160.0
     }
