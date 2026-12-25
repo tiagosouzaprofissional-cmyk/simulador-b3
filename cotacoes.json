@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "24/12/2026 01:38",
+  "atualizado_em": "25/12/2026 01:30",
   "destaques": [
     "BBAS3",
     "BBSE3",
@@ -453,10 +453,10 @@
     },
     "RAIZ4": {
       "nome": "RAIZ4",
-      "preco": 12.21,
+      "preco": 12.39,
       "dy": 6.0,
-      "dpa": 0.73,
-      "teto_bazin": 12.21
+      "dpa": 0.74,
+      "teto_bazin": 12.39
     },
     "GGBR4": {
       "nome": "GGBR4",
