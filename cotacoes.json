@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "31/12/2026 01:49",
+  "atualizado_em": "01/01/2027 01:59",
   "destaques": [
     "BBAS3",
     "BBSE3",
@@ -453,10 +453,10 @@
     },
     "RAIZ4": {
       "nome": "RAIZ4",
-      "preco": 11.35,
+      "preco": 10.7,
       "dy": 6.0,
-      "dpa": 0.68,
-      "teto_bazin": 11.35
+      "dpa": 0.64,
+      "teto_bazin": 10.7
     },
     "GGBR4": {
       "nome": "GGBR4",
@@ -765,13 +765,6 @@
       "dy": 2.83,
       "dpa": 0.27,
       "teto_bazin": 4.5
-    },
-    "MRVE3": {
-      "nome": "MRVE3",
-      "preco": 4.69,
-      "dy": 6.0,
-      "dpa": 0.28,
-      "teto_bazin": 4.69
     },
     "DIRR3": {
       "nome": "DIRR3",
