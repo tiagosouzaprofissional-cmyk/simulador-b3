@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "01/01/2027 01:59",
+  "atualizado_em": "02/01/2027 02:06",
   "destaques": [
     "BBAS3",
     "BBSE3",
@@ -765,6 +765,13 @@
       "dy": 2.83,
       "dpa": 0.27,
       "teto_bazin": 4.5
+    },
+    "MRVE3": {
+      "nome": "MRVE3",
+      "preco": 4.69,
+      "dy": 6.0,
+      "dpa": 0.28,
+      "teto_bazin": 4.69
     },
     "DIRR3": {
       "nome": "DIRR3",
